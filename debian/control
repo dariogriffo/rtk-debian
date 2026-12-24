@@ -1,0 +1,28 @@
+Source: rtk-oss
+Section: utils
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Build-Depends: debhelper-compat (= 13), wget, ca-certificates
+Standards-Version: 4.6.2
+Homepage: https://www.rtk-ai.app
+Rules-Requires-Root: no
+
+Package: rtk-oss
+Architecture: amd64 arm64
+Depends: ${misc:Depends}
+Conflicts: rtk
+Replaces: rtk
+Description: token-saving command output filter for AI coding agents (rtk)
+ rtk (Rust Token Killer) sits between an AI coding agent and the shell: it
+ runs common development commands (git, cargo, npm, pytest, docker, kubectl
+ and 100+ more) and compresses their output before it reaches the model,
+ typically cutting 60-90% of the tokens. rtk init installs a hook or rules file
+ for Claude Code, Gemini CLI, Codex, Copilot, Cursor and other agents, and
+ rtk gain shows how many tokens were saved.
+ .
+ The command is rtk. This is the Apache-2.0 edition (rtk-oss): every hook and
+ command filter, without the BUSL-1.1 pipeline engine, so rtk pipeline is not
+ available. It is a single static binary with no dependencies. Telemetry is
+ off unless you opt in. Updates come through apt; the optional rtk-proxy
+ daemon (BUSL-1.1) is not part of this package, rtk init -g offers to download
+ it into your home directory.

@@ -1,0 +1,23 @@
+rtk-oss (FULL_VERSION) stable; urgency=low
+
+  ## 1.4.0 (2026-12-16)
+
+  Features
+  - init: guided setup with agent and pipeline menus.
+  - proxy: store the time spent in the request pipeline.
+  - telemetry: the opt-in ping adds engine, pipeline, hook and proxy counts,
+    names the agents rtk is set up for and sends only public names; init asks
+    for consent again because the ping holds more counts.
+  - tracking: record project_path on parse failures.
+
+  Bug fixes
+  - hook: give a hook-owned ask its own reason on Claude Code.
+  - init: keep an existing file's mode when rtk init rewrites it.
+  - jest: only drop run when it's the first arg.
+  - jj: pass diff-bearing jj log flags through via exclude_command.
+  - log: count and sample lines without a severity.
+  - search: fall back to passthrough when grep rejects parse flags.
+  - telemetry: change only the telemetry keys when saving a consent answer.
+
+  Older entries have been trimmed. The complete upstream changelog lives at
+  https://github.com/rtk-ai/rtk/blob/master/CHANGELOG.md

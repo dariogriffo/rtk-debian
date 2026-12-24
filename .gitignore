@@ -1,0 +1,19 @@
+# .deb Packages
+*.deb
+
+# Source packages
+*.dsc
+*.orig.tar.gz
+*.debian.tar.xz
+
+# Downloaded / extracted upstream release artifacts
+rtk-oss-*/
+rtk-oss-*.tar.gz
+checksums.txt
+/usr/
+/DEBIAN/
+/t/
+.rtk_release_name
+
+.idea/*
+.DS_Store
